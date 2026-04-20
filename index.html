@@ -19,7 +19,6 @@
       overflow: hidden;
     }
 
-    /* Starry background */
     .stars {
       position: fixed;
       width: 100%;
@@ -34,10 +33,7 @@
       to { background-position: 10000px 10000px; }
     }
 
-    h1 {
-      font-size: 2rem;
-      margin-bottom: 15px;
-    }
+    h1 { font-size: 2rem; margin-bottom: 15px; }
 
     .big-photo {
       width: 80%;
@@ -55,9 +51,7 @@
       100% { box-shadow: 0 0 15px #ff66cc; }
     }
 
-    .buttons {
-      margin: 20px;
-    }
+    .buttons { margin: 20px; }
 
     button {
       background: #ff66cc;
@@ -71,18 +65,10 @@
       transition: transform 0.3s, background 0.3s;
     }
 
-    button:hover {
-      transform: scale(1.1);
-      background: #ff99ff;
-    }
+    button:hover { transform: scale(1.1); background: #ff99ff; }
 
-    .message {
-      margin-top: 20px;
-      font-size: 1.4rem;
-      min-height: 40px;
-    }
+    .message { margin-top: 20px; font-size: 1.4rem; min-height: 40px; }
 
-    /* Sparkle animation */
     .sparkle {
       animation: sparkle 1.5s infinite;
       background: linear-gradient(90deg, #fff, #ff66cc, #ff99ff, #fff);
@@ -116,7 +102,6 @@
 
   <div class="message" id="messageBox"></div>
 
-  <!-- Romantic music -->
   <audio id="loveSong" src="audio/glamorous.mp3"></audio>
 
   <script>
